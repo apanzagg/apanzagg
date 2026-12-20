@@ -15,14 +15,6 @@
 
 ---
 
-### 💙 About Me
-
-- 🎓 Mahasiswa **Informatika, Universitas Bengkulu**
-- 🏛️ **Direktur Utama UKM ERCOM** (Engineering Research Community)
-- 🌱 Sedang mendalami **Web Development, AI/Machine Learning, dan IoT**
-- 🛠️ Suka membangun tools, otomasi, dan proyek yang bermanfaat
-- ⚡ Motto: *Bersemi, Bersatu, Berjaya*
-
 ### 🔵 Tech Stack
 
 <div align="center">
